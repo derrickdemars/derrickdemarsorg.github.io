@@ -94,6 +94,23 @@
       "offline": "games/offline/Algebra II - Solving Quadratics.html"
     },
     {
+      "id": "polynomial-characteristics",
+      "classes": [
+        "Algebra II"
+      ],
+      "title": "Characteristics of Polynomial Functions and Their Graphs",
+      "subtitle": "End behavior, relative extrema, increasing and decreasing intervals, rough sketches",
+      "categories": [
+        "End Behavior",
+        "Relative Extrema",
+        "Increasing/Decreasing",
+        "Rough Sketch",
+        "Concepts & Strategy"
+      ],
+      "live": "games/Play.dc.html?bank=polynomial-characteristics",
+      "offline": "games/offline/Algebra II - Characteristics of Polynomial Functions and Their Graphs.html"
+    },
+    {
       "id": "parent-functions",
       "classes": [
         "Algebra III"
