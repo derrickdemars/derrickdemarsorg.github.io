@@ -447,7 +447,7 @@ class Component extends DCLogic {
     const tiles = [];
     VALUES.forEach((val, ri) => cats.forEach((c, ci) => { const used = s.used.includes(ci * 5 + ri); tiles.push({ label: used ? '' : '$' + val, opacity: used ? 0.3 : 1, pointer: used ? 'none' : 'auto', open: () => this.open(ci, ri) }); }));
     const c = s.cur; let cur = null;
-    if (c) { const it = cats[c.ci].items[c.ri]; cur = { category: cats[c.ci].name, valueText: c.wager != null ? `Wager $${c.wager}` : '$' + VALUES[c.ri], qEl: tex(it.q), aEl: ansEl(it.a), stepEls: it.steps.map(x => ({ el: tex(x) })), strategyEl: tex(it.strategy), fig: b.fig ? b.fig(it, { showParent: s.showParent }) : null, hasParent: !!it.parent }; }
+    if (c) { const it = cats[c.ci].items[c.ri]; cur = { category: cats[c.ci].name, valueText: c.wager != null ? `Wager $${c.wager}` : '$' + VALUES[c.ri], qEl: tex(it.q), aEl: ansEl(it.a), stepEls: it.steps.map(x => ({ el: tex(x) })), strategyEl: tex(it.strategy), fig: b.fig ? b.fig(it, { showParent: s.showParent, stage: s.stage }) : null, hasParent: !!it.parent }; }
     const pts = c ? this.pointsFor(c) : 0;
     const sorted = tlist.slice().sort((a, z) => z.score - a.score);
     const top = sorted[0] ? sorted[0].score : 0, winners = sorted.filter(t => t.score === top);
